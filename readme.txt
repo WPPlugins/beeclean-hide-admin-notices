@@ -12,7 +12,7 @@ Captures admin notices, stores each one in a searchable log, and hides only the 
 
 == Description ==
 
-Most notice hiders simply remove notices from the page. BeeClean works the other way round: it captures each notice first, writes a copy to its own log, and only then hides it. A notice BeeClean cannot store is a notice BeeClean does not hide.
+Most notice hiders simply remove notices from the page. BeeClean works the other way round: it captures each notice first, writes a copy to its own log, and only then hides it. A notice BeeClean cannot store is a notice BeeClean does not hide. Developed by Tamjidul Azam
 
 Because every notice is run and read individually, BeeClean knows which plugin, theme or must-use plugin produced it. You get a log you can search and filter by source, and per-source rules instead of one blunt on/off switch.
 
