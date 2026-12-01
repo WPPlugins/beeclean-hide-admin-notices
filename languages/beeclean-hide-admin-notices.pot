@@ -1,0 +1,599 @@
+# Copyright (C) 2026 ITBee Solution
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BeeClean – Hide Admin Notices 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/beeclean-hide-admin-notices\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-25T17:16:59+00:00\n"
+"X-Generator: BeeClean build script\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: beeclean-hide-admin-notices\n"
+
+#: includes/class-beeclean-admin.php:319
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-beeclean-admin.php:294
+msgid "%d notice"
+msgid_plural "%d notices"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-beeclean-admin.php:409
+msgid "%d notice hidden"
+msgid_plural "%d notices hidden"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/dashboard.php:121
+#: admin/views/log.php:172
+msgid "%s ago"
+msgstr ""
+
+#: admin/views/log.php:184
+msgid "A notice can only be re-displayed by the plugin that created it. \"Show this notice again\" tells BeeClean to stop hiding it, so it appears the next time that plugin prints it."
+msgstr ""
+
+#: admin/views/dashboard.php:71
+msgid "A notice is hidden only after a copy of it has been stored."
+msgstr ""
+
+#: admin/views/dashboard.php:56
+msgid "Across every page load"
+msgstr ""
+
+#: admin/views/sources.php:54
+msgid "Actions"
+msgstr ""
+
+#: admin/views/dashboard.php:29
+msgid "Active"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:73
+msgid "Add Plugins"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:74
+msgid "Add Themes"
+msgstr ""
+
+#: admin/views/log.php:59
+msgid "All sources"
+msgstr ""
+
+#: admin/views/log.php:49
+msgid "All types"
+msgstr ""
+
+#: admin/views/sources.php:129
+msgid "Always show"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:136
+msgid "Always show notices on"
+msgstr ""
+
+#: admin/views/sources.php:72
+msgid "Always shown"
+msgstr ""
+
+#: admin/views/dashboard.php:73
+msgid "Anything that reads as security, update or data related stays visible, whatever the settings say."
+msgstr ""
+
+#: admin/views/partials/header.php:26
+#: includes/class-beeclean-admin.php:48
+#: includes/class-beeclean-admin.php:49
+msgid "BeeClean"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:59
+msgid "BeeClean Dashboard"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:86
+msgid "BeeClean Settings"
+msgstr ""
+
+#: includes/class-beeclean-actions.php:261
+msgid "BeeClean is active again."
+msgstr ""
+
+#: admin/views/settings.php:41
+msgid "BeeClean is currently holding %d notice."
+msgid_plural "BeeClean is currently holding %d notices."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-beeclean-actions.php:263
+msgid "BeeClean is now disabled. No notices will be hidden."
+msgstr ""
+
+#: includes/class-beeclean-actions.php:262
+msgid "BeeClean is now enabled."
+msgstr ""
+
+#: admin/views/partials/header.php:50
+msgid "BeeClean is paused until %s. Every notice is being shown."
+msgstr ""
+
+#: includes/class-beeclean-actions.php:260
+msgid "BeeClean is paused. Every notice will be shown until the pause ends."
+msgstr ""
+
+#: admin/views/dashboard.php:91
+msgid "BeeClean is switched off, so every notice is being shown. Turn it on to start capturing."
+msgstr ""
+
+#: admin/views/settings.php:59
+msgid "BeeClean makes no external requests and collects no analytics. Captured notices are kept in your own database, with scripts, styles, security tokens and anything that looks like a key or password stripped out before anything is written."
+msgstr ""
+
+#: includes/class-beeclean-admin.php:225
+msgid "BeeClean never hides a notice it cannot keep a copy of. Turning the log off therefore stops it hiding anything at all."
+msgstr ""
+
+#: includes/class-beeclean-admin.php:406
+msgid "BeeClean off"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:188
+msgid "BeeClean only hides a notice once it has stored a copy of it. WordPress core notices, settings confirmations and anything that reads as security or update related are always shown."
+msgstr ""
+
+#: includes/class-beeclean-admin.php:404
+msgid "BeeClean paused"
+msgstr ""
+
+#: admin/views/partials/header.php:29
+msgid "BeeClean sections"
+msgstr ""
+
+#: admin/views/dashboard.php:89
+msgid "Browse your dashboard for a minute. As soon as a plugin prints a notice BeeClean may hide, it will appear here."
+msgstr ""
+
+#: includes/class-beeclean-admin.php:197
+msgid "Captured notices are stored in your own database. Nothing is sent anywhere."
+msgstr ""
+
+#: admin/views/log.php:77
+msgid "Clear log"
+msgstr ""
+
+#: admin/views/settings.php:49
+msgid "Clear the notice log"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:380
+msgid "Clear the whole notice log? The stored copies cannot be recovered."
+msgstr ""
+
+#: admin/views/dashboard.php:74
+msgid "Confirmations from a form you just submitted are always shown."
+msgstr ""
+
+#: admin/views/partials/header.php:15
+#: includes/class-beeclean-admin.php:60
+msgid "Dashboard"
+msgstr ""
+
+#: admin/views/log.php:155
+msgid "Delete"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:175
+msgid "Delete entries after"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:381
+msgid "Delete this entry from the log?"
+msgstr ""
+
+#: admin/views/settings.php:53
+msgid "Deleting the plugin removes its settings, the notice log and the source list from your database. Deactivating it leaves everything in place."
+msgstr ""
+
+#: admin/views/sources.php:81
+msgid "Ends in %s"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:167
+msgid "Entries kept"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:59
+msgid "Error"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:249
+msgid "Error notices are left visible by default because they usually need an answer."
+msgstr ""
+
+#: admin/views/log.php:89
+msgid "Every notice BeeClean hides is stored here with its type, source and message, so nothing is lost."
+msgstr ""
+
+#: admin/views/sources.php:34
+msgid "Every plugin, theme or must-use plugin that has printed an admin notice since BeeClean was activated. Allow a source to let all of its notices through, or mute one to hide everything it prints for a while."
+msgstr ""
+
+#: admin/views/log.php:67
+msgid "Filter"
+msgstr ""
+
+#: admin/views/log.php:57
+msgid "Filter by source"
+msgstr ""
+
+#: admin/views/log.php:47
+msgid "Filter by type"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:113
+msgid "General"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:77
+msgid "General Settings"
+msgstr ""
+
+#: admin/views/sources.php:52
+msgid "Hidden"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:68
+msgid "Hidden Notice Log"
+msgstr ""
+
+#: admin/views/log.php:143
+msgid "Hide it again"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:120
+msgid "Hide notices"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:206
+msgid "Hide the notice types selected below"
+msgstr ""
+
+#: admin/views/dashboard.php:69
+msgid "How BeeClean decides"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:57
+msgid "Information"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:159
+msgid "Keep a log"
+msgstr ""
+
+#: admin/views/dashboard.php:103
+#: admin/views/log.php:108
+msgid "Last seen"
+msgstr ""
+
+#: admin/views/dashboard.php:63
+msgid "Manage sources"
+msgstr ""
+
+#: includes/class-beeclean-classifier.php:74
+msgid "Must-use plugin: %s"
+msgstr ""
+
+#: admin/views/sources.php:166
+msgid "Mute 30 days"
+msgstr ""
+
+#: admin/views/sources.php:148
+msgid "Mute 7 days"
+msgstr ""
+
+#: admin/views/sources.php:74
+msgid "Muted"
+msgstr ""
+
+#: admin/views/sources.php:175
+msgid "Muting hides every notice type from that source, including warnings. A mute ends on its own, so a plugin you silenced for a month starts speaking again afterwards. Security and update wording is protected even for a muted source."
+msgstr ""
+
+#: includes/class-beeclean-admin.php:316
+msgid "Never"
+msgstr ""
+
+#: admin/views/sources.php:88
+msgid "No end date"
+msgstr ""
+
+#: admin/views/log.php:91
+msgid "No notices match those filters."
+msgstr ""
+
+#: admin/views/sources.php:42
+msgid "No sources recorded yet."
+msgstr ""
+
+#: admin/views/sources.php:91
+msgid "Normal rules"
+msgstr ""
+
+#: admin/views/dashboard.php:85
+msgid "Nothing has been hidden yet."
+msgstr ""
+
+#: admin/views/dashboard.php:101
+#: admin/views/log.php:105
+msgid "Notice"
+msgstr ""
+
+#: admin/views/partials/header.php:16
+#: includes/class-beeclean-admin.php:69
+msgid "Notice Log"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:77
+msgid "Notice Sources"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:152
+msgid "Notice log"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:128
+msgid "Notice types BeeClean may hide"
+msgstr ""
+
+#: admin/views/sources.php:51
+msgid "Notices"
+msgstr ""
+
+#: admin/views/dashboard.php:46
+msgid "Notices in the log"
+msgstr ""
+
+#: admin/views/dashboard.php:32
+msgid "Off"
+msgstr ""
+
+#: admin/views/dashboard.php:49
+msgid "Open the log"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:424
+msgid "Open the notice log"
+msgstr ""
+
+#: admin/views/dashboard.php:75
+msgid "Output that is not purely a notice, such as a script or a form, is left alone."
+msgstr ""
+
+#: admin/views/dashboard.php:26
+msgid "Paused"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:459
+#: includes/class-beeclean-actions.php:54
+msgid "Permission denied"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:70
+msgid "Plugins"
+msgstr ""
+
+#: admin/views/settings.php:58
+msgid "Privacy"
+msgstr ""
+
+#: admin/views/dashboard.php:80
+msgid "Recently hidden"
+msgstr ""
+
+#: admin/views/sources.php:110
+#: admin/views/log.php:71
+msgid "Reset"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:434
+msgid "Resume hiding"
+msgstr ""
+
+#: admin/views/partials/header.php:55
+msgid "Resume now"
+msgstr ""
+
+#: admin/views/sources.php:53
+msgid "Rule"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:273
+msgid "Screens where a notice is usually the answer to something you just did."
+msgstr ""
+
+#: admin/views/log.php:43
+#: admin/views/log.php:45
+msgid "Search notices"
+msgstr ""
+
+#: admin/views/log.php:107
+msgid "Seen"
+msgstr ""
+
+#: admin/views/log.php:124
+msgid "Set to show again"
+msgstr ""
+
+#: admin/views/partials/header.php:18
+#: includes/class-beeclean-admin.php:87
+#: includes/class-beeclean-plugin.php:113
+msgid "Settings"
+msgstr ""
+
+#: admin/views/settings.php:20
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-beeclean-admin.php:443
+msgid "Show all notices for 10 minutes"
+msgstr ""
+
+#: admin/views/log.php:94
+msgid "Show every stored notice"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:215
+msgid "Show how many notices were hidden in the toolbar"
+msgstr ""
+
+#: admin/views/log.php:149
+msgid "Show this notice again"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:72
+msgid "Site Health"
+msgstr ""
+
+#: admin/views/sources.php:50
+#: admin/views/dashboard.php:102
+#: admin/views/log.php:106
+msgid "Source"
+msgstr ""
+
+#: admin/views/partials/header.php:17
+#: includes/class-beeclean-admin.php:78
+msgid "Sources"
+msgstr ""
+
+#: admin/views/sources.php:43
+msgid "Sources appear here as soon as one of your plugins or themes prints an admin notice."
+msgstr ""
+
+#: admin/views/dashboard.php:60
+msgid "Sources seen"
+msgstr ""
+
+#: admin/views/dashboard.php:38
+msgid "Status"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:224
+msgid "Store every notice BeeClean hides"
+msgstr ""
+
+#: admin/views/settings.php:35
+msgid "Stored data"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:56
+msgid "Success"
+msgstr ""
+
+#: includes/class-beeclean-actions.php:258
+msgid "That notice is back under the normal BeeClean rules."
+msgstr ""
+
+#: includes/class-beeclean-actions.php:257
+msgid "That notice will be shown again the next time its plugin produces it."
+msgstr ""
+
+#: includes/class-beeclean-actions.php:256
+msgid "The log entry has been deleted."
+msgstr ""
+
+#: admin/views/log.php:88
+msgid "The log is empty."
+msgstr ""
+
+#: includes/class-beeclean-actions.php:255
+msgid "The notice log has been cleared."
+msgstr ""
+
+#: includes/class-beeclean-actions.php:259
+msgid "The rule for that source has been saved."
+msgstr ""
+
+#: includes/class-beeclean-classifier.php:91
+msgid "Theme: %s"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:75
+msgid "Themes"
+msgstr ""
+
+#: admin/views/log.php:134
+msgid "This is the copy BeeClean stored when the notice was hidden. It is a record, not a live notice."
+msgstr ""
+
+#: admin/views/dashboard.php:54
+msgid "Times hidden"
+msgstr ""
+
+#: includes/class-beeclean-admin.php:144
+msgid "Toolbar indicator"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:76
+msgid "Tools"
+msgstr ""
+
+#: admin/views/dashboard.php:41
+msgid "Turn off"
+msgstr ""
+
+#: admin/views/dashboard.php:41
+msgid "Turn on"
+msgstr ""
+
+#: admin/views/dashboard.php:100
+#: admin/views/log.php:104
+msgid "Type"
+msgstr ""
+
+#: includes/class-beeclean-log.php:182
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-beeclean-classifier.php:37
+msgid "Unknown source"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:71
+msgid "Updates"
+msgstr ""
+
+#: admin/views/log.php:129
+msgid "View the stored copy"
+msgstr ""
+
+#: includes/class-beeclean-settings.php:58
+msgid "Warning"
+msgstr ""
+
+#: admin/views/sources.php:32
+msgid "Where your notices come from"
+msgstr ""
+
+#: includes/class-beeclean-classifier.php:101
+msgid "WordPress core"
+msgstr ""
+
+#: admin/views/dashboard.php:72
+msgid "WordPress core notices are never hidden: updates, paused plugins, recovery mode and the password nag always appear."
+msgstr ""
+
+#: includes/class-beeclean-actions.php:53
+msgid "You do not have permission to manage BeeClean."
+msgstr ""
+
+#: includes/class-beeclean-admin.php:458
+msgid "You do not have permission to view this page."
+msgstr ""
